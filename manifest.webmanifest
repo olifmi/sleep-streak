@@ -1,0 +1,5 @@
+{
+  "name": "早睡打卡", "short_name": "早睡打卡", "description": "简单、私密的每日早睡打卡。",
+  "start_url": "./", "display": "standalone", "background_color": "#f5f4fb", "theme_color": "#322568",
+  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
